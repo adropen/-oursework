@@ -1,13 +1,40 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
-
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
-    }
+public void main() {
+    EmployeeBook book = new EmployeeBook();
+    Employee emp1 = new Employee("Артур Артурович", 1, 10000);
+    Employee emp2 = new Employee("Иван Иванович", 2, 104320);
+    Employee emp3 = new Employee("Игнат Игнатович", 3, 10042);
+    Employee emp4 = new Employee("Герман Германович", 4, 20000);
+    Employee emp5 = new Employee("Марат Маратович", 5, 30000);
+    Employee emp6 = new Employee("Артём Артёмович", 1, 43000);
+    Employee emp7 = new Employee("Андрей Андреевич", 2, 100);
+    Employee emp8 = new Employee("Валера Валеръевич", 4, 1000);
+    Employee emp9 = new Employee("Владимир Владимирович", 3, 99999);
+    Employee emp10 = new Employee("Сергей Сергеевич", 2, 10000333);
+    Employee emp11 = new Employee("Максим Максимович", 5, 10421);
+    boolean isAdded1 = book.addEmployee(emp1);
+    boolean isAdded2 = book.addEmployee(emp2);
+    boolean isAdded3 = book.addEmployee(emp3);
+    boolean isAdded4 = book.addEmployee(emp4);
+    boolean isAdded5 = book.addEmployee(emp5);
+    boolean isAdded6 = book.addEmployee(emp6);
+    boolean isAdded7 = book.addEmployee(emp7);
+    boolean isAdded8 = book.addEmployee(emp8);
+    boolean isAdded9 = book.addEmployee(emp9);
+    boolean isAdded10 = book.addEmployee(emp10);
+    boolean isAdded11 = book.addEmployee(emp11);
+    System.out.println(isAdded1);
+    System.out.println(isAdded2);
+    System.out.println(isAdded3);
+    System.out.println(isAdded4);
+    System.out.println(isAdded5);
+    System.out.println(isAdded6);
+    System.out.println(isAdded7);
+    System.out.println(isAdded8);
+    System.out.println(isAdded9);
+    System.out.println(isAdded10);
+    System.out.println(isAdded11);
+    book.printAllEmployees();
+    book.calculateAverageSalary();
+    book.printTaxes("PROGRESSIVE");
+    book.findFirstEmployee(1, 10000);
 }
